@@ -1,3 +1,4 @@
 # MyProject
 
-Some developmenys
+This is my basic coding project
+Some developments
